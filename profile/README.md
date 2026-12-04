@@ -10,7 +10,8 @@ Built with Rust, GTK4 and Libadwaita. Currently supporting Google Drive and mult
 ## Ecosystem
 
 - [DriveSync](https://github.com/rafatosta/drivesync) — application and synchronization engine.
-- [Nautilus integration](https://github.com/rafatosta/drivesync-nautilus) — testing.
+- [Nautilus integration](https://github.com/drivesync-org/nautilus) — testing.
+- [DriveSync Indicator](https://github.com/drivesync-org/gnome-shell) — GNOME Shell integration, experimental.
 - Dolphin and Plasma integrations — planned.
 
 [Website](https://drivesync-org.github.io) · [Documentation](https://github.com/rafatosta/drivesync/tree/main/docs)
